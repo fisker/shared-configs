@@ -44,7 +44,7 @@
     "@fisker/markdownlint-cli2-config": "0.1.0",
     "@fisker/prettier-config": "6.0.1",
     "ava": "8.0.1",
-    "del-cli": "7.0.0",
+    "del-cli": "8.0.1",
     "eslint": "10.8.0",
     "esm-utils": "4.4.2",
     "lerna": "9.0.7",
