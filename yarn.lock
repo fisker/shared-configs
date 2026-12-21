@@ -1081,7 +1081,7 @@ __metadata:
   resolution: "@fisker/eslint-config-jest@workspace:packages/eslint-config-jest"
   dependencies:
     "@eslint/config-inspector": "npm:3.1.0"
-    eslint-plugin-jest: "npm:29.16.0"
+    eslint-plugin-jest: "npm:29.18.2"
   peerDependencies:
     eslint: "*"
   languageName: unknown
@@ -4467,9 +4467,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest@npm:29.16.0":
-  version: 29.16.0
-  resolution: "eslint-plugin-jest@npm:29.16.0"
+"eslint-plugin-jest@npm:29.18.2":
+  version: 29.18.2
+  resolution: "eslint-plugin-jest@npm:29.18.2"
   dependencies:
     "@typescript-eslint/utils": "npm:^8.0.0"
   peerDependencies:
@@ -4484,7 +4484,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10/f57ddcfe950dde5792bee08a7dfe10e7a557c35a23a7e37f7c174e17271993b9310f180d253e3f4fbe31f205ffc1cff111131b47e24471601bef50493e4403a8
+  checksum: 10/389e75976c633570022cdece37e472b9fe5800b784df80c7d38d48af469654634278f23e73cfebe334933774eea8c8c18e3476ff439c5417a1ede37adcd70d6b
   languageName: node
   linkType: hard
 
