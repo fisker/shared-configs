@@ -22,8 +22,8 @@
     ":npm",
     ":automergeLinters",
     ":semanticCommits",
-    ":timezone(Asia/Shanghai)",
     ":pinDevDependencies",
+    ":timezone(Asia/Shanghai)",
     ":assignee(fisker)",
     ":reviewer(fisker)"
   ],
@@ -56,11 +56,11 @@
     ]
   },
   "ignoreDeps": [
+    "node",
+    "typescript",
     "caniuse-lite",
     "caniuse-db",
     "electron-to-chromium",
-    "renovate",
-    "node",
-    "typescript"
+    "renovate"
   ]
 }

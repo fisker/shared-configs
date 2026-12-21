@@ -28,6 +28,7 @@ const defaultConfig = {
     ':automergeLinters',
     // ':doNotPinPackage',
     ':semanticCommits',
+    ':pinDevDependencies',
     ':timezone(Asia/Shanghai)',
     // ':automergePatch',
     // ':automergePr',
@@ -35,6 +36,9 @@ const defaultConfig = {
     ':reviewer(fisker)',
     // 'npm:unpublishSafe',
   ],
+  lockFileMaintenance: {
+    enabled: true,
+  },
   ignorePresets: [],
   packageRules: [
     {
@@ -42,8 +46,9 @@ const defaultConfig = {
       matchManagers: ['github-actions'],
     },
     {
-      groupName: 'devDependencies',
+      groupName: 'non-major dev-dependencies',
       matchDepTypes: ['devDependencies'],
+      matchUpdateTypes: ['minor', 'patch'],
     },
   ],
   rangeStrategy: 'bump',
@@ -52,6 +57,8 @@ const defaultConfig = {
     // assignees: ['@fisker'],
   },
   ignoreDeps: [
+    'node',
+    'typescript',
     'caniuse-lite',
     'caniuse-db',
     'electron-to-chromium',
