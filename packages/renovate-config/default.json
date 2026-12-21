@@ -27,6 +27,9 @@
     ":assignee(fisker)",
     ":reviewer(fisker)"
   ],
+  "lockFileMaintenance": {
+    "enabled": true
+  },
   "ignorePresets": [],
   "packageRules": [
     {
@@ -56,6 +59,8 @@
     "caniuse-lite",
     "caniuse-db",
     "electron-to-chromium",
-    "renovate"
+    "renovate",
+    "node",
+    "typescript"
   ]
 }
