@@ -5,8 +5,6 @@ export default [
   {
     name: 'fisker/eslint-plugin-unicorn',
     rules: {
-      'unicorn/consistent-boolean-name': 'off',
-
       // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/HEAD/docs/rules/no-process-exit.md
       'unicorn/no-process-exit': 'warn',
 
@@ -85,21 +83,7 @@ export default [
 
       'unicorn/no-unnecessary-polyfills': 'off',
 
-      'unicorn/import-style': [
-        'error',
-        {
-          styles: {
-            path: {
-              namespace: true,
-              named: true,
-            },
-            'node:path': {
-              namespace: true,
-              named: true,
-            },
-          },
-        },
-      ],
+      'unicorn/import-style': 'off',
 
       'unicorn/better-dom-traversing': 'off',
       'unicorn/consistent-compound-words': 'off',
@@ -111,6 +95,9 @@ export default [
       'unicorn/no-top-level-assignment-in-function': 'off',
       'unicorn/no-unsafe-string-replacement': 'off',
       'unicorn/require-array-sort-compare': 'off',
+      'unicorn/consistent-boolean-name': 'off',
+      'unicorn/single-line-block-comment-style': 'off',
+      'unicorn/prefer-single-object-destructuring': 'off',
     },
   },
 ]
