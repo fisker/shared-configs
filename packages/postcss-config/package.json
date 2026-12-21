@@ -21,7 +21,7 @@
     "test": "echo \"no test yet\""
   },
   "dependencies": {
-    "postcss-preset-env": "11.3.2"
+    "postcss-preset-env": "11.6.3"
   },
   "peerDependencies": {
     "postcss": "*"
