@@ -1,6 +1,6 @@
 {
   "name": "@fisker/markdownlint-cli2-config",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "fisker's Shareable markdownlint-cli2 Configuration",
   "keywords": [
     "fisker",

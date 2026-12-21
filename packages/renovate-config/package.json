@@ -1,6 +1,6 @@
 {
   "name": "@fisker/renovate-config",
-  "version": "5.0.1",
+  "version": "5.0.2",
   "description": "fisker's shareable renovate configuration",
   "keywords": [
     "fisker",

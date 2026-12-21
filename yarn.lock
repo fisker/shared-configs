@@ -1365,7 +1365,14 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@fisker/markdownlint-cli2-config@npm:0.1.0, @fisker/markdownlint-cli2-config@workspace:packages/markdownlint-cli2-config":
+"@fisker/markdownlint-cli2-config@npm:0.1.0":
+  version: 0.1.0
+  resolution: "@fisker/markdownlint-cli2-config@npm:0.1.0"
+  checksum: 10/bf565a2f075233d14b98610d95419ce5fd2f6ca601b8695360faf762f2fe8d83ae04efb54700e3249bacea37463b450f03c9b24d2afd1a46764b043f6652d815
+  languageName: node
+  linkType: hard
+
+"@fisker/markdownlint-cli2-config@workspace:packages/markdownlint-cli2-config":
   version: 0.0.0-use.local
   resolution: "@fisker/markdownlint-cli2-config@workspace:packages/markdownlint-cli2-config"
   languageName: unknown
@@ -1381,7 +1388,16 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@fisker/prettier-config@npm:6.0.1, @fisker/prettier-config@workspace:packages/prettier-config":
+"@fisker/prettier-config@npm:6.0.1":
+  version: 6.0.1
+  resolution: "@fisker/prettier-config@npm:6.0.1"
+  peerDependencies:
+    prettier: "*"
+  checksum: 10/8014c1ade7c3fd0325a419484c9081502d738a406a1b0b8b84028601cae3018ed153274f4704443437fecce47e6799e5bc181e47a51c8e773f98785107e4b7ef
+  languageName: node
+  linkType: hard
+
+"@fisker/prettier-config@workspace:packages/prettier-config":
   version: 0.0.0-use.local
   resolution: "@fisker/prettier-config@workspace:packages/prettier-config"
   peerDependencies:
