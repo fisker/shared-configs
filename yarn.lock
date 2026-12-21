@@ -1405,7 +1405,7 @@ __metadata:
   resolution: "@fisker/stylelint-config@workspace:packages/stylelint-config"
   dependencies:
     postcss-html: "npm:2.0.1"
-    stylelint-config-html: "npm:1.1.0"
+    stylelint-config-html: "npm:2.0.0"
     stylelint-config-recommended: "npm:18.0.0"
     stylelint-config-recommended-scss: "npm:17.0.1"
     stylelint-config-recommended-vue: "npm:2.0.0"
@@ -8942,13 +8942,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-config-html@npm:1.1.0":
-  version: 1.1.0
-  resolution: "stylelint-config-html@npm:1.1.0"
+"stylelint-config-html@npm:2.0.0":
+  version: 2.0.0
+  resolution: "stylelint-config-html@npm:2.0.0"
   peerDependencies:
-    postcss-html: ^1.0.0
-    stylelint: ">=14.0.0"
-  checksum: 10/d1b01043bcb07e33f826a59a0a22db762c07930d68e2c2c3a538aa8b0e02dc64b44abbb40e9a7583e053c04bbf18b167cbb1b714e343ef5bbe68b96860273480
+    postcss-html: ^2.0.0
+    stylelint: ">=16.0.0"
+  checksum: 10/83b21d4dc0cd201261b6f59d2f19d72f774fc294dc1037269d16a8379a0f66a4a22358211998a0a544e240b325735cfe718d7828c62fd983e74092f71d16d9ed
   languageName: node
   linkType: hard
 
