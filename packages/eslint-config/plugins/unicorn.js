@@ -5,6 +5,8 @@ export default [
   {
     name: 'fisker/eslint-plugin-unicorn',
     rules: {
+      'unicorn/consistent-boolean-name': 'off',
+
       // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/HEAD/docs/rules/no-process-exit.md
       'unicorn/no-process-exit': 'warn',
 
