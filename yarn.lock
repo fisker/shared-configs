@@ -1123,7 +1123,7 @@ __metadata:
     "@stylistic/eslint-plugin": "npm:5.10.0"
     ava: "npm:8.0.1"
     eslint-config-prettier: "npm:10.2.0"
-    eslint-plugin-es-x: "npm:10.0.0"
+    eslint-plugin-es-x: "npm:10.1.0"
     eslint-plugin-n: "npm:18.6.0"
     eslint-plugin-promise: "npm:7.3.0"
     eslint-plugin-regexp: "npm:3.1.1"
@@ -4441,16 +4441,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-es-x@npm:10.0.0":
-  version: 10.0.0
-  resolution: "eslint-plugin-es-x@npm:10.0.0"
+"eslint-plugin-es-x@npm:10.1.0":
+  version: 10.1.0
+  resolution: "eslint-plugin-es-x@npm:10.1.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.1.2"
     "@eslint-community/regexpp": "npm:^4.12.1"
     eslint-type-tracer: "npm:^0.5.1"
   peerDependencies:
     eslint: ">=10.6.0"
-  checksum: 10/543fa0dc7f814f91f31b7db3779a7360eac6909d816622ddcfbfdeb4b503605109eb350451fc2fa0708691dcc502db2ec197138be4bb9dec64ef3a68ad86dcea
+  checksum: 10/28596c3edfcf1c2567c4965805c3f2fa5b1b255ba1555fa3069860188143d3aca3aae8ed2f1aaed0dbdbdc26c3abdb67d4f6fe4d2a38fdec4b2d859c7097942a
   languageName: node
   linkType: hard
 
