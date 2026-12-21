@@ -920,7 +920,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eslint-community/eslint-utils@npm:4.10.1":
+"@eslint-community/eslint-utils@npm:4.10.1, @eslint-community/eslint-utils@npm:^4.10.1":
   version: 4.10.1
   resolution: "@eslint-community/eslint-utils@npm:4.10.1"
   dependencies:
@@ -1019,15 +1019,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eslint/json@npm:^2.0.0":
-  version: 2.0.1
-  resolution: "@eslint/json@npm:2.0.1"
+"@eslint/json@npm:^2.1.0":
+  version: 2.1.2
+  resolution: "@eslint/json@npm:2.1.2"
   dependencies:
     "@eslint/core": "npm:^1.2.1"
-    "@eslint/plugin-kit": "npm:^0.7.2"
-    "@humanwhocodes/momoa": "npm:^3.3.10"
+    "@eslint/plugin-kit": "npm:^0.7.3"
+    "@humanwhocodes/momoa": "npm:^3.3.13"
     natural-compare: "npm:^1.4.0"
-  checksum: 10/f6d222fbcfb0d3203a1dcb67574a797780951bd3f261d17963fe5c7c8a81338771b39cc178bd6cf27804a37f42b0bc47a11e5d067884dd7fcbc849060b43db7f
+  checksum: 10/35d89757cfc9b175bdb048ee89880d93c8aad4584d162c5fbdb40730b948e50e43f19b7855cbe154deefb893d126dd4d8e339f1813be7789b7f54486f5dfbe98
   languageName: node
   linkType: hard
 
@@ -1048,12 +1048,22 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@eslint/plugin-kit@npm:^0.7.3":
+  version: 0.7.3
+  resolution: "@eslint/plugin-kit@npm:0.7.3"
+  dependencies:
+    "@eslint/core": "npm:^1.2.1"
+    levn: "npm:^0.4.1"
+  checksum: 10/bd603f0438d6829a5b0c8cbb90383e3b0fda3aac3a87faa22c80124ce4121f5dcfe8ef9b933c3308cbed70a27c4f51036403e3f0cb64ca2743e595dd865ccef6
+  languageName: node
+  linkType: hard
+
 "@fisker/eslint-config-ava@workspace:packages/eslint-config-ava":
   version: 0.0.0-use.local
   resolution: "@fisker/eslint-config-ava@workspace:packages/eslint-config-ava"
   dependencies:
     "@eslint/config-inspector": "npm:3.1.0"
-    eslint-plugin-ava: "npm:17.0.1"
+    eslint-plugin-ava: "npm:18.0.0"
   peerDependencies:
     eslint: "*"
   languageName: unknown
@@ -1249,10 +1259,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@humanwhocodes/momoa@npm:^3.3.10":
-  version: 3.3.10
-  resolution: "@humanwhocodes/momoa@npm:3.3.10"
-  checksum: 10/c6c0f1586ec45af5052202e1c438fdb3950ecd7574e6375731d95a89543dff6890ee61605e5dfff8c26c6380bc6018681f6030b3c09135b469221f439f7668d3
+"@humanwhocodes/momoa@npm:^3.3.13":
+  version: 3.3.16
+  resolution: "@humanwhocodes/momoa@npm:3.3.16"
+  checksum: 10/deeb1317ffde3852ffb5396640c0ed46a0c666bb5492ff6105a5e6e62e264ac12ba21b2ceab8ad5e6220ee9208e6c00c515af13a8d267d8e31cd8a96afb85767
   languageName: node
   linkType: hard
 
@@ -4408,19 +4418,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-ava@npm:17.0.1":
-  version: 17.0.1
-  resolution: "eslint-plugin-ava@npm:17.0.1"
+"eslint-plugin-ava@npm:18.0.0":
+  version: 18.0.0
+  resolution: "eslint-plugin-ava@npm:18.0.0"
   dependencies:
-    "@eslint-community/eslint-utils": "npm:^4.9.1"
-    "@eslint/json": "npm:^2.0.0"
+    "@eslint-community/eslint-utils": "npm:^4.10.1"
+    "@eslint/json": "npm:^2.1.0"
     espree: "npm:^11.2.0"
     espurify: "npm:^3.2.0"
     micro-spelling-correcter: "npm:^1.1.1"
     resolve-from: "npm:^5.0.0"
   peerDependencies:
     eslint: ">=10"
-  checksum: 10/05180d5ee2148be21eb0c1ff45653cc3fa16f6ead45406bde025b4c3174f95fa110ea999c2da7597e394e100eaa58ea215ac3aca1610742b42f52166179943f9
+  checksum: 10/595bfe900d162e6d6d317c6d6738430bea236dada6ad30f00d0225ef1db1f1670a05f586851a9fbad145141e80fc894e7c6afe3e11fea5720ce1f6b6a5447358
   languageName: node
   linkType: hard
 
