@@ -1384,7 +1384,7 @@ __metadata:
   dependencies:
     postcss-html: "npm:2.0.1"
     stylelint-config-html: "npm:2.0.0"
-    stylelint-config-recommended: "npm:18.0.0"
+    stylelint-config-recommended: "npm:19.1.0"
     stylelint-config-recommended-scss: "npm:18.0.0"
     stylelint-config-recommended-vue: "npm:2.0.0"
     stylelint-config-standard: "npm:41.1.0"
@@ -8951,16 +8951,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-config-recommended@npm:18.0.0":
-  version: 18.0.0
-  resolution: "stylelint-config-recommended@npm:18.0.0"
-  peerDependencies:
-    stylelint: ^17.0.0
-  checksum: 10/7fadaca52bcd4522f5c053fc0b3722f4ade02682bcac26055b7814e9ba99bd7cef6b82c166e6d7ad8cbe1d27d9da2736f48b644a270fa51d93f8255a63e92fcc
-  languageName: node
-  linkType: hard
-
-"stylelint-config-recommended@npm:^19.0.0":
+"stylelint-config-recommended@npm:19.1.0, stylelint-config-recommended@npm:^19.0.0":
   version: 19.1.0
   resolution: "stylelint-config-recommended@npm:19.1.0"
   peerDependencies:
