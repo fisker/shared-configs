@@ -28,7 +28,7 @@
   ],
   "dependencies": {
     "postcss-html": "2.0.1",
-    "stylelint-config-html": "1.1.0",
+    "stylelint-config-html": "2.0.0",
     "stylelint-config-recommended": "18.0.0",
     "stylelint-config-recommended-scss": "18.0.0",
     "stylelint-config-recommended-vue": "2.0.0",
