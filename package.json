@@ -52,7 +52,7 @@
     "npm-run-all2": "9.0.3",
     "prettier": "3.9.6",
     "prettier-format": "4.0.0",
-    "rollup": "4.62.3",
+    "rollup": "5.1.0",
     "sort-package-json": "4.0.0",
     "write-prettier-file": "3.0.3"
   },
