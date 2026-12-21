@@ -32,6 +32,7 @@ export default [
           checkShorthandImports: true,
           replacements: {
             configuration: false,
+            repository: false,
           },
         },
       ],
